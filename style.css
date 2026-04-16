@@ -2,12 +2,40 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: 'Poppins', sans-serif;
+    font-family: "Comfortaa", cursive;
+}
+
+h3 {
+    font-size: 22px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    height: 30px;
+    color: #F5F5DC;
+    font-weight: bold;
+}
+
+#boton-carrito {
+    background-color: #F5F5DC;
+    border: none;
+    cursor: pointer;
+    font-size: 20px;
+    color: cornflowerblue;
+    font-weight: bold;
+    width: 70px;
+    border-radius: 15px;
+}
+
+nav button{
+    justify-self: end; 
 }
 
 nav{
     display: grid;
     grid-template-columns: 1fr 1fr;
+    background-color: lightseagreen;
+    margin-bottom: 10px;
+    padding-right: 20px;
 }
 
 nav p {
@@ -16,6 +44,24 @@ nav p {
 
 p{
     font-size: 20px;
+}
+
+.precio {
+    color: lightseagreen;
+    font-weight: bold;
+}
+
+.mensaje-vacio{
+    justify-self: start;
+}
+
+.btn {
+    background-color: lightseagreen;
+    border: none;
+    cursor: pointer;
+    font-size: 20px;
+    color: #F5F5DC;
+    font-weight: bold;
 }
 
 .banner {
@@ -41,13 +87,25 @@ h2{
     text-align: center;
 }
 
+.card {
+    border: 2px solid lightseagreen;
+    border-radius: 15px;
+}
+
 .card-img-top {
     display: flex;
     justify-content: center;
     height: 250px;
+    object-fit: cover;
+    border-radius: 15px;
 }
 
 .card-body {
     text-align: center;
 }
+
+.card-title {
+    min-height: 90px;
+}
+
 
